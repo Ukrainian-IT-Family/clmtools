@@ -68,4 +68,4 @@ php artisan ide-helper:meta
 
 To debug the application we highly recommend you to use xDebug, it is already pre-installed in dockerized environment, but you should setup your IDE.
 
-You can debug your app with [Telescope](https://laravel.com/docs/9.x/telescope) tool which is installed already
+You can debug your app with [Telescope](https://laravel.com/docs/13.x/telescope) tool which is installed already

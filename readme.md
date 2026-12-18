@@ -9,7 +9,7 @@
 Backend:
 
 * PHP 8.5
-* [Laravel 9](https://laravel.com)
+* [Laravel 13](https://laravel.com)
 * [Docker](https://www.docker.com/)
 * [Docker-compose](https://docs.docker.com/compose/)
 * [Beanstalkd](https://github.com/beanstalkd/beanstalkd) - message queue
